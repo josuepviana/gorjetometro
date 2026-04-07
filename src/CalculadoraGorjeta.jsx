@@ -22,7 +22,12 @@ export default function CalculadoraGorjeta() {
         <input
           type="number"
           value={valorConta}
-          onChange={(e) => setValorConta(e.target.value)}
+          onChange={(e) => {
+            const valor = Math.min(Number(e.target.value), 100000);
+            setValorConta(valor === 0 ? "" : String(valor));
+          }}
+          max="100000"
+          min="0"
         />
       </div>
       <div class="input-group">
