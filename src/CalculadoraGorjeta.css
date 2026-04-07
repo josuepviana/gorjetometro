@@ -1,0 +1,86 @@
+:root{
+  background-color: rgb(188, 188, 188);
+  font-family: Arial, Helvetica, sans-serif;
+}
+#calculadora-gorjeta {
+  max-width: 420px;
+  margin: 60px auto;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.input-group {
+  background: #fff;
+  border: 0.5px solid #ddd;
+  border-radius: 12px;
+  padding: 16px 20px 16px 10px;
+  margin: 12px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+input[type="number"] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 0.5px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+input[type="number"]:focus {
+  border-color: #999;
+}
+
+button {
+  border: 0.5px solid #ddd;
+  border-radius: 8px;
+  background: transparent;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  margin: 6px;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #f5f5f5;
+}
+
+button[disabled] {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+  accent-color: #1a1a1a;
+}
+
+p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+p:last-child {
+  border-top: #1a1a1a 0.5px solid;
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 10px;
+  padding-top: 15px;
+  text-align: center;
+
+}
